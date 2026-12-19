@@ -328,38 +328,38 @@
 <p align="center"><sub>BEYOND CODE</sub></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg"><img src="assets/rule-light.svg" alt="" width="100%"></picture></p>
 
-很喜欢东方 Project，也喜欢做东方 MMD。除了代码，虚拟歌姬、音游、摄影、COS、数字艺术和数码 DIY 也一直是我的兴趣。下面这几段 MMD 可以先看看，更多作品在 [YouTube @sixtdreamnight](https://www.youtube.com/@sixtdreamnight) 和 [Bilibili](https://space.bilibili.com/514345038)。
+很喜欢东方 Project，也喜欢做东方 MMD。除了代码，虚拟歌姬、音游、摄影、COS、数字艺术和数码 DIY 也一直是我的兴趣。下面这几段 MMD 可以先看看，更多作品在 [Bilibili](https://space.bilibili.com/514345038) 和 [YouTube @sixtdreamnight](https://www.youtube.com/@sixtdreamnight)。
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <div align="center">
-<a href="https://www.youtube.com/watch?v=ShBCRr_Xx_8"><img src="assets/mmd/ShBCRr_Xx_8.jpg" alt="【東方MMD】完璧で洒脱な[A]ddiction! 视频缩略图" width="100%"></a>
+<a href="https://www.bilibili.com/video/BV1wtnM6UEBS"><img src="assets/mmd/BV1wtnM6UEBS.jpg" alt="Bilibili 视频封面：MMD 第六感" width="100%"></a>
 <br>
-<a href="https://www.youtube.com/watch?v=ShBCRr_Xx_8">【東方MMD】完璧で洒脱な[A]ddiction!</a>
+<a href="https://www.bilibili.com/video/BV1wtnM6UEBS">【MMD】急速奔腾的心脏无法撒谎【第六感】</a>
 </div>
 </td>
 <td width="50%" valign="top">
 <div align="center">
-<a href="https://www.youtube.com/watch?v=ihvCzPr6J6w"><img src="assets/mmd/ihvCzPr6J6w.jpg" alt="【东方MMD】夢醒了 不知醉 视频缩略图" width="100%"></a>
+<a href="https://www.bilibili.com/video/BV1She26TEvx"><img src="assets/mmd/BV1She26TEvx.jpg" alt="Bilibili 视频封面：MMD 帝国少女" width="100%"></a>
 <br>
-<a href="https://www.youtube.com/watch?v=ihvCzPr6J6w">【东方MMD】夢醒了 不知醉</a>
+<a href="https://www.bilibili.com/video/BV1She26TEvx">【MMD】对着高楼之上的星星许下我的愿望【帝国少女】</a>
 </div>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <div align="center">
-<a href="https://www.youtube.com/watch?v=4hmC0nm-MXo"><img src="assets/mmd/4hmC0nm-MXo.jpg" alt="【MMD】『千本桜』 夜ニ紛レ 视频缩略图" width="100%"></a>
+<a href="https://www.bilibili.com/video/BV1L6nb6cEeL"><img src="assets/mmd/BV1L6nb6cEeL.jpg" alt="Bilibili 视频封面：MMD Beat Eater" width="100%"></a>
 <br>
-<a href="https://www.youtube.com/watch?v=4hmC0nm-MXo">【MMD】『千本桜』 夜ニ紛レ</a>
+<a href="https://www.bilibili.com/video/BV1L6nb6cEeL">【MMD】不断起舞直到厌倦【Beat Eater】</a>
 </div>
 </td>
 <td width="50%" valign="top">
 <div align="center">
-<a href="https://www.youtube.com/watch?v=FkRI4gXec30"><img src="assets/mmd/FkRI4gXec30.jpg" alt="【MMD】2025年になっても『シンデレラ』を見ているのか？ 视频缩略图" width="100%"></a>
+<a href="https://www.bilibili.com/video/BV1qhUVzuEwb"><img src="assets/mmd/BV1qhUVzuEwb.jpg" alt="Bilibili 视频封面：MMD シンデレラ" width="100%"></a>
 <br>
-<a href="https://www.youtube.com/watch?v=FkRI4gXec30">【MMD】2025年になっても『シンデレラ』を見ているのか？</a>
+<a href="https://www.bilibili.com/video/BV1qhUVzuEwb">【MMD】「最最最 最喜欢你啦！」【シンデレラ (Giga First Night Remix)】</a>
 </div>
 </td>
 </tr>
