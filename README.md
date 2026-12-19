@@ -29,9 +29,9 @@
 <p align="center"><sub>ABOUT</sub></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg"><img src="assets/rule-light.svg" alt="" width="100%"></picture></p>
 
-我是梦夜十六（DreamNight），南京邮电大学人工智能专业本科生。平时写 C++ / Python / TypeScript，在 AI 与系统、桌面应用、游戏开发之间来回折腾：会因为好奇手写一遍 Transformer，也会为了自己顺手去做一套界面、一个桌面工具或一个小游戏。
+我是梦夜十六（DreamNight），南京邮电大学人工智能专业本科生。平时写 C++ / Python / TypeScript，在 AI 与系统、算法、桌面应用、游戏开发之间反复横跳（）。
 
-我也喜欢东方 Project、MMD、虚拟歌姬、音游、摄影和视觉设计——这些和代码一样，都是我会认真投入时间的东西。日常大量使用 Claude Code、Codex、DSH 等 AI 编程工具，不过怎么设计、怎么取舍、怎么验证，还是自己拍板。
+喜欢东方 Project、MMD、虚拟歌姬、音游、摄影（）所以欢迎民那来找我扩列呀！这些和代码一样，都是我会认真投入时间的东西呢！日常大量使用 Claude Code、Codex、DSH 等 AI 编程工具，是智能人工旷世奇才呢！
 
 <h2 align="center">02 · 最近在折腾</h2>
 <p align="center"><sub>NOW</sub></p>
