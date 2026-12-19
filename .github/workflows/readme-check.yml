@@ -1,0 +1,35 @@
+name: README check
+
+on:
+  push:
+    paths:
+      - 'README.md'
+      - 'assets/**'
+      - '.github/scripts/check-readme.mjs'
+      - '.github/workflows/readme-check.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'assets/**'
+      - '.github/scripts/check-readme.mjs'
+      - '.github/workflows/readme-check.yml'
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Check README links and assets
+        run: node .github/scripts/check-readme.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
