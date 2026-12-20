@@ -316,7 +316,6 @@
 
 <p align="center">
 <strong>AI Coding Environment</strong> &nbsp;<sub>AI 编程环境</sub><br>
-<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" height="28">
 <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge" alt="Codex" height="28">
 <img src="https://img.shields.io/badge/Work%20Buddy-2563EB?style=for-the-badge" alt="Work Buddy" height="28">
 <img src="https://img.shields.io/badge/Trae-00BFA5?style=for-the-badge" alt="Trae" height="28">
