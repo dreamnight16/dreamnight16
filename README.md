@@ -277,7 +277,6 @@
 <strong>AI & Machine Learning</strong> &nbsp;<sub>人工智能与机器学习</sub><br>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" height="28">
 <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" height="28">
-<img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" height="28">
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI" height="28">
 </p>
 
