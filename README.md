@@ -29,7 +29,7 @@
 <p align="center"><sub>ABOUT</sub></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg"><img src="assets/rule-light.svg" alt="" width="100%"></picture></p>
 
-我是梦夜十六（DreamNight），南京邮电大学人工智能专业本科生。平时写 C++ / Python / TypeScript，在 AI 与系统、算法、桌面应用、游戏开发之间反复横跳（）。
+这里是是梦夜！（DreamNight），人工智能本科生。平时写 C++ / Python，在 AI 与系统、算法、桌面应用、游戏开发之间反复横跳（）。
 
 喜欢东方 Project、MMD、虚拟歌姬、音游、摄影（）所以欢迎民那来找我扩列呀！这些和代码一样，都是我会认真投入时间的东西呢！日常大量使用 Claude Code、Codex、DSH 等 AI 编程工具，是智能人工旷世奇才呢！
 
@@ -38,8 +38,8 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg"><img src="assets/rule-light.svg" alt="" width="100%"></picture></p>
 
 - **在写**：用 C++20 从零实现 [cpp-transformer](https://github.com/dreamnight16/cpp-transformer)；打磨 [Yumema](https://github.com/dreamnight16/ai-companion) 与 [companion-engine](https://github.com/dreamnight16/companion-engine)；继续做东方题材的 [东方阵符录](https://github.com/dreamnight16/TouHouNights)。
-- **在研究**：Transformer 的反向传播、KV Cache 与数值验证；本地 LLM 路由、角色记忆与关系状态；把 [DNDL 4.0](https://github.com/dreamnight16/dreamnight-design) 落到更多真实界面里。
-- **在玩**：东方 Project、MMD、虚拟歌姬和音游，偶尔拍点照片、折腾视觉设计和数码 DIY。
+- **在研究**：Transformer 的反向传播、KV Cache 与数值验证；本地 LLM 路由、角色记忆与关系状态；把 [DNDL 4.0](https://github.com/dreamnight16/dreamnight-design) 做到更多真实界面里。
+- **在玩**：东方 Project、MMD、V家和音游，偶尔拍点照片、折腾视觉设计和数码 DIY。
 
 <h2 align="center">03 · 精选创作</h2>
 <p align="center"><sub>SELECTED CREATIONS</sub></p>
@@ -328,7 +328,7 @@
 <p align="center"><sub>BEYOND CODE</sub></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg"><img src="assets/rule-light.svg" alt="" width="100%"></picture></p>
 
-很喜欢东方 Project，也喜欢做东方 MMD。除了代码，虚拟歌姬、音游、摄影、COS、数字艺术和数码 DIY 也一直是我的兴趣。下面这几段 MMD 可以先看看，更多作品在 [Bilibili](https://space.bilibili.com/514345038) 和 [YouTube @sixtdreamnight](https://www.youtube.com/@sixtdreamnight)。
+很喜欢东方！也喜欢做东方 MMD。除了代码，虚拟歌姬、音游、摄影、COS、数字艺术和数码 DIY 也一直是我的兴趣！更多作品在 [Bilibili](https://space.bilibili.com/514345038) 和 [YouTube @sixtdreamnight](https://www.youtube.com/@sixtdreamnight)。
 
 <table>
 <tr>
